@@ -10,6 +10,8 @@ I hope this is an OK place to do this: ask questions and write some tips on use.
 - I realize these must be stupid questions. I looked for some documentation on running after building but could not find any.
 - Can it integrate with Arduino so any load triggers TyQt instead of TeensyDuino?
 
+Thanks
+
 ### Answer (Koromix)
 
 This would probably be better as a GitHub issue but we'll continue here for now.
@@ -17,5 +19,3 @@ This would probably be better as a GitHub issue but we'll continue here for now.
 Right now, TyTools works well on Linux but it does not support "static" builds, meaning the binaries depend on shared libraries (Qt5 and libudev). This is not necessarily a problem unless you want to distribute compiled binaries. `static-qt-linux` is an old branch I made when I tried to fix that but it was unstable and I never finished the job, so consider this branch abandoned (at least for a while).
 
 The master branch is all you need. I've just updated the section `Build on Linux` in README.md with installation instructions. TyCommander can be integrated to Arduino, just point the integration tool to the Arduino directory, most likely `/usr/share/arduino` if you have installed it through the distribution package manager (but it could also be /opt/arduino or something like that).
-
-Thanks
