@@ -10,7 +10,7 @@ I hope this is an OK place to do this: ask questions and write some tips on use.
 - I realize these must be stupid questions. I looked for some documentation on running after building but could not find any.
 - Can it integrate with Arduino so any load triggers TyQt instead of TeensyDuino?
 
-### Koromix
+### Answer (Koromix)
 
 This would probably be better as a GitHub issue but we'll continue here for now.
 
